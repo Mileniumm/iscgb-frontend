@@ -65,7 +65,7 @@ export class FormularioLogin {
 
     const { dni, password } = this.formulario.getRawValue();
 
-    // El usuario escribe "12.345.678"; el backend espera "12345678".
+    // El usuario escribe "10.000.001"; el backend espera "10000001".
     this.enviar.emit({ dni: normalizarDni(dni), password });
   }
 
