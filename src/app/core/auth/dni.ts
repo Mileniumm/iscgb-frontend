@@ -1,16 +1,16 @@
 /**
- * La gente escribe el DNI como se lo enseñaron: "10.000.001".
- * El backend lo espera limpio: "10000001".
+ * La gente escribe el DNI como se lo enseñaron: "12.345.678".
+ * El backend lo espera limpio: "12345678".
  *
  * Traducir entre las dos formas es responsabilidad del frontend.
  */
 
-/** Deja solo los dígitos. "10.000.001" → "10000001" */
+/** Deja solo los dígitos. "12.345.678" → "12345678" */
 export function normalizarDni(valor: string): string {
   return valor.replace(/\D/g, '');
 }
 
-/** Agrega los puntos para mostrar. "10000001" → "10.000.001" */
+/** Agrega los puntos para mostrar. "12345678" → "12.345.678" */
 export function formatearDni(valor: string): string {
   return normalizarDni(valor).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 }
