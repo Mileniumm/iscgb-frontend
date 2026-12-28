@@ -9,6 +9,10 @@ Hecho con Angular 21 (standalone y sin `zone.js`), Tailwind CSS v4, formularios
 reactivos y Vitest. El backend es una Web API en .NET 10 y vive en otro
 repositorio.
 
+> **Sobre esta copia.** Es la versión de portafolio de Milena Previgliano. El repositorio original del equipo es [AnahidBG/ISCGB_Frontend](https://github.com/AnahidBG/ISCGB_Frontend). El historial conserva los commits y la autoría de cada integrante; se reemplazaron por datos de ejemplo los DNI y los enlaces internos.
+>
+> **Mi rol:** diseño UX/UI de todas las pantallas en Figma y desarrollo del frontend.
+
 ## Arrancar
 
 ```bash
