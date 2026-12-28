@@ -38,9 +38,8 @@ export const MENSAJE_ERROR_MIS_JUSTIFICATIVOS =
  * Justificativos de inasistencia.
  *
  * Mismo patrón que `AuthService` y `LegajoService`: una clase abstracta con
- * una implementación HTTP real. A diferencia de aquellos, acá NO hay versión
- * mock — los tres endpoints existen y funcionan en el backend, así que no
- * hace falta simular nada.
+ * una implementación HTTP real, que es la que usa la aplicación, y una versión
+ * simulada para `npm run demo`.
  */
 export abstract class JustificativosService {
   /**

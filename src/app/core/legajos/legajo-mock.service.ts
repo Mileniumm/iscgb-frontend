@@ -93,7 +93,7 @@ const LEGAJO_POR_DEFECTO: readonly DocumentoLegajo[] = [];
 const RESUMEN_INSTITUCIONAL_INVENTADO: readonly LegajoResumenUsuario[] = [
   {
     idUsuario: 5,
-    nombreCompleto: 'Angel Silva',
+    nombreCompleto: 'Andrés Sosa',
     dni: '10000005',
     documentos: [
       { idLegajo: 3, idTipoDoc: 1, estado: 'Aprobado', rutaArchivo: 'uploads/transferencia-titulos.pdf' },
@@ -154,7 +154,7 @@ const PENDIENTES_INVENTADOS: readonly DocumentoLegajo[] = [
   {
     id: 4,
     nombre: 'Título de Grado - Analítico',
-    propietario: 'Angel Silva',
+    propietario: 'Andrés Sosa',
     estado: 'Pendiente',
     fechaSubida: new Date('2026-08-22'), comentario: null, fechaVencimiento: null, presentadoFisico: false
   },
