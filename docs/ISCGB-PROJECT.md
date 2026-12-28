@@ -171,7 +171,7 @@ Para las personas: que Secretaría y Dirección sientan el proceso más ágil, y
 - **Anahid Giaquinta**: Product Owner, Scrum Master y backend.
 - **Angel Silva**: backend.
 - **Milena Previgliano**: UX/UI y frontend.
-- **Gonzalo Perulero**: UX/UI, frontend y DevOps.
+- **Gonzalo Perulero**: frontend y DevOps.
 - **Agustín Lupiañe**: QA.
 - **Karina Salto**: docente a cargo de la práctica.
 
