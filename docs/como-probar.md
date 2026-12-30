@@ -200,7 +200,7 @@ persona con otro correo.
 
 Desde el 23/10/2026, con el backend del 17/10 o posterior (PR #40). Hace falta una
 persona activa con un correo al que tengas acceso. El mail sale de
-`notificacionesiscgb@gmail.com` y puede caer en spam.
+la casilla de notificaciones del sistema y puede caer en spam.
 
 - [ ] En el login, "¿Olvidaste tu contraseña?" abre `/recuperar-contrasena`.
 - [ ] Enviar sin DNI, con 5 números o con letras marca "Ingresá un DNI de 7 u 8

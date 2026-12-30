@@ -123,10 +123,8 @@ PR #44).
 6. **Sello del certificado, a verificar.** Ahora es `sello.JPG`, pero el código lo
    busca en `wwwroot/images/` y en el repo está en `wwwRoot/Images/`. En Windows
    anda; en Linux y Docker las mayúsculas importan y el certificado respondería 500.
-7. **Una clave en el repo.** `appsettings.Development.json` trae `Email:Password`
-   (la contraseña de aplicación del correo que manda los mails). Debería ir en una
-   variable de entorno o en `dotnet user-secrets`, y esa contraseña habría que
-   regenerarla.
+7. **Configuración sensible.** Tiene que ir en variables de entorno o en
+   `dotnet user-secrets`, fuera del repo.
 
 Resueltos el 10/11/2026 por la tarde (`d60d93c` y `bd7b565`): el mail al rechazar
 un documento o un justificativo, con el motivo (regla 4); el motivo en el rechazo de

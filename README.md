@@ -45,11 +45,9 @@ pantallas del sistema y desarrollé la mayor parte del frontend.
 Fue un trabajo en equipo, para Práctica Profesionalizante II de la Tecnicatura
 Superior en Desarrollo de Software. Esta es mi copia de portafolio: el
 repositorio original es
-[AnahidBG/ISCGB_Frontend](https://github.com/AnahidBG/ISCGB_Frontend) y la API
-en .NET 10, hecha por mis compañeros, está en
-[AnahidBG/ISCGB_Backend](https://github.com/AnahidBG/ISCGB_Backend). El
-historial conserva la autoría de cada integrante; los DNI y los enlaces internos
-se reemplazaron por datos de ejemplo.
+[AnahidBG/ISCGB_Frontend](https://github.com/AnahidBG/ISCGB_Frontend). La API en
+.NET 10 la hicieron mis compañeros. El historial conserva la autoría de cada
+integrante; los DNI y los enlaces internos se reemplazaron por datos de ejemplo.
 
 ## Tecnologías
 
